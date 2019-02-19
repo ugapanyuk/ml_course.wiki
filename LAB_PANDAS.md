@@ -33,3 +33,5 @@
 - https://www.shanelynn.ie/merge-join-dataframes-python-pandas-index-1/ (в разделе "Example data" данной статьи содержится рекомендуемый набор данных для проведения экспериментов).
 
 Пример сравнения Pandas и PandaSQL - https://github.com/miptgirl/udacity_engagement_analysis/blob/master/pandasql_example.ipynb
+
+Набор упражнений по Pandas с решениями - https://github.com/guipsamora/pandas_exercises

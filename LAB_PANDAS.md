@@ -22,12 +22,11 @@
 Пример решения задания - https://www.kaggle.com/kashnitsky/a1-demo-pandas-and-uci-adult-dataset-solution 
 
 #### Часть 2.
-Выполните следующие запросы: 
+Выполните следующие запросы с использованием двух различных библиотек - [Pandas](https://pandas.pydata.org) и [PandaSQL](https://github.com/yhat/pandasql): 
 - один произвольный запрос на соединение двух наборов данных 
 - один произвольный запрос на группировку набора данных с использованием функций агрегирования
-с использованием двух различных библиотек - [Pandas](https://pandas.pydata.org) и [PandaSQL](https://github.com/yhat/pandasql).
 
-Сравните время выполнения запросов.
+Сравните время выполнения каждого запроса в Pandas и PandaSQL.
 
 В качестве примеров можно использовать следующие статьи:
 - https://www.shanelynn.ie/summarising-aggregation-and-grouping-data-in-python-pandas/ 

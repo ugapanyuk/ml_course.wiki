@@ -15,21 +15,22 @@
 #### Часть 1.
 Выполните первое демонстрационное задание "demo assignment" под названием "Exploratory data analysis with Pandas" со страницы курса https://mlcourse.ai/assignments
 
+Условие задания - https://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_english/assignments_demo/assignment01_pandas_uci_adult.ipynb?flush_cache=true 
 
+Набор данных можно скачать здесь - https://archive.ics.uci.edu/ml/datasets/Adult 
 
+Пример решения задания - https://www.kaggle.com/kashnitsky/a1-demo-pandas-and-uci-adult-dataset-solution 
 
-* Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course/wiki/DSLIST) 
+#### Часть 2.
+Выполните следующие запросы: 
+- один произвольный запрос на соединение двух наборов данных 
+- один произвольный запрос на группировку набора данных с использованием функций агрегирования
+с использованием двух различных библиотек - [Pandas](https://pandas.pydata.org) и [PandaSQL](https://github.com/yhat/pandasql).
 
-Для лабораторных работ не рекомендуется выбирать датасеты большого размера.
+Сравните время выполнения запросов.
 
-* Создать ноутбук, который содержит следующие разделы:
-1) Текстовое описание выбранного Вами набора данных.
-2) Основные характеристики датасета.
-3) Визуальное исследование датасета.
-4) Информация о корреляции признаков.
+В качестве примеров можно использовать следующие статьи:
+- https://www.shanelynn.ie/summarising-aggregation-and-grouping-data-in-python-pandas/ 
+- https://www.shanelynn.ie/merge-join-dataframes-python-pandas-index-1/ (в разделе "Example data" данной статьи содержится рекомендуемый набор данных для проведения экспериментов).
 
-* Сформировать отчет и разместить его в своем репозитории на github.
-
-В качестве опорного примера для выполнения лабораторной работы можно использовать – https://github.com/ugapanyuk/ml_course/blob/master/labs/eda_visualization.ipynb 
-
-Дополнительно примеры решения задач, содержащие визуализацию, можно посмотреть в репозитории курса mlcourse.ai - https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)  
+Пример сравнения Pandas и PandaSQL - https://github.com/miptgirl/udacity_engagement_analysis/blob/master/pandasql_example.ipynb

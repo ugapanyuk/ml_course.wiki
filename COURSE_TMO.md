@@ -6,6 +6,7 @@
 1. [Библиотеки обработки данных для языка Python](https://github.com/ugapanyuk/ml_course/blob/master/common/pdf/pandas_lect.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course/blob/master/common/notebooks/missing/handling_missing_norm.ipynb)
 1. [Метод k-ближайших соседей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/knn/knn.ipynb)
+1. [Оценка качества моделей машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/metrics/metrics.ipynb)
 
 ## Лабораторные работы:
 

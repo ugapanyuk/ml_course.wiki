@@ -4,7 +4,7 @@
 
 ### Вариант №1. 
 
-Для заданного набора данных проведите корреляционный анализ. Сделайте выводы о возможности построения моделей машинного обучения и о возможном вкладе признаков в модель.
+Для заданного набора данных проведите корреляционный анализ. В случае наличия пропусков в данных удалите строки или колонки, содержащие пропуски. Сделайте выводы о возможности построения моделей машинного обучения и о возможном вкладе признаков в модель.
 
 #### Наборы данных:
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html#sklearn.datasets.load_boston
@@ -38,4 +38,14 @@
 
 ### Вариант №4. 
 
-Для заданного набора данных постройте основные графики, входящие в этап разведочного анализа данных. Какие графики Вы построили и почему? Какие выводы о наборе данных Вы можете сделать на основании построенных графиков?
+Для заданного набора данных постройте основные графики, входящие в этап разведочного анализа данных. В случае наличия пропусков в данных удалите строки или колонки, содержащие пропуски. Какие графики Вы построили и почему? Какие выводы о наборе данных Вы можете сделать на основании построенных графиков?
+
+#### Наборы данных:
+1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html#sklearn.datasets.load_boston
+1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn.datasets.load_iris
+1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html#sklearn.datasets.load_wine
+1. https://www.kaggle.com/carlolepelaars/toy-dataset
+1. https://www.kaggle.com/ronitf/heart-disease-uci
+1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
+1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict_Ver1.1.csv)
+1. https://www.kaggle.com/lava18/google-play-store-apps

@@ -14,5 +14,8 @@
 1. [Изучение библиотек обработки данных](https://github.com/ugapanyuk/ml_course/wiki/LAB_PANDAS)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course/wiki/LAB_MISSING)
 
+## Рубежные контроли:
+1. [Задания для РК №1](https://github.com/ugapanyuk/ml_course/wiki/RK_1_TMO)
+
 ## Полезные ссылки:
 1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)

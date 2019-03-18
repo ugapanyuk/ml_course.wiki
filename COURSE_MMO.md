@@ -13,6 +13,7 @@
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course/wiki/LAB_EDA_VISUALIZATION)
 1. [Изучение библиотек обработки данных](https://github.com/ugapanyuk/ml_course/wiki/LAB_PANDAS)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course/wiki/LAB_MISSING)
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей](https://github.com/ugapanyuk/ml_course/wiki/LAB_KNN)
 
 ## Рубежные контроли:
 1. [Задания для РК №1](https://github.com/ugapanyuk/ml_course/wiki/RK_1)

@@ -8,6 +8,7 @@
 1. [Метод k-ближайших соседей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/knn/knn.ipynb)
 1. [Оценка качества моделей машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/metrics/metrics.ipynb)
 1. [Подбор параметров модели](https://github.com/ugapanyuk/ml_course/blob/master/common/notebooks/crossval/crossval.ipynb)
+1. [Градиентный спуск и линейные модели машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/linear/linear.ipynb)
 
 ## Лабораторные работы:
 

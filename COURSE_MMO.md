@@ -13,7 +13,7 @@
 1. [Деревья решений](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/trees/trees.ipynb)
 1. [Отдельные технологии](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/technologies/technologies_2.ipynb)
 1. [Использование текстовых признаков](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/text/text.ipynb)
-1. [Ансамбли моделей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/ensembles/ensembles_1.ipynb)
+1. [Ансамбли моделей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/ensembles/ensembles.ipynb)
 
 ## Лабораторные работы:
 

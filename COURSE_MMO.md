@@ -14,6 +14,7 @@
 1. [Отдельные технологии](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/technologies/technologies_2.ipynb)
 1. [Использование текстовых признаков](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/text/text.ipynb)
 1. [Ансамбли моделей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/ensembles/ensembles.ipynb)
+1. [Наивный байесовский классификатор](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/nb/nb.ipynb)
 
 ## Лабораторные работы:
 
@@ -32,4 +33,4 @@
 
 ## Полезные ссылки:
 1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
-
+1. [Data Fest](https://datafest.ru/)

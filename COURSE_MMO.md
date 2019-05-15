@@ -15,6 +15,7 @@
 1. [Использование текстовых признаков](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/text/text.ipynb)
 1. [Ансамбли моделей](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/ensembles/ensembles.ipynb)
 1. [Наивный байесовский классификатор](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/nb/nb.ipynb)
+1. [Кластеризация](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/cluster/cluster.ipynb)
 
 ## Лабораторные работы:
 

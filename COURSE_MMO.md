@@ -1,5 +1,10 @@
 # Репозиторий курса "Методы машинного обучения", магистратура, 2 семестр.
 
+## Требования к распределенному экзамену
+
+1. [Требования к распределенному экзамену](https://github.com/ugapanyuk/ml_course/wiki/MMO_DELIVERY)
+1. Вопросы и задачи к экзамену для желающих сдавать по билетам (пока в процессе подготовки)
+
 ## Лекции:
 
 1. [Вводная лекция](https://github.com/ugapanyuk/ml_course/blob/master/mmo/lect/mmo_lect_1.pdf)
@@ -31,6 +36,7 @@
 
 ## Рубежные контроли:
 1. [Задания для РК №1](https://github.com/ugapanyuk/ml_course/wiki/RK_1)
+1. [Задания для РК №2](https://github.com/ugapanyuk/ml_course/wiki/RK_2)
 
 ## Полезные ссылки:
 1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)

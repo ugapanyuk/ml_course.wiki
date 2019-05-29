@@ -36,6 +36,7 @@
 
 ## Рубежные контроли:
 1. [Задания для РК №1](https://github.com/ugapanyuk/ml_course/wiki/RK_1)
+1. [Задания для РК №2](https://github.com/ugapanyuk/ml_course/wiki/RK_2)
 
 ## Полезные ссылки:
 1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)

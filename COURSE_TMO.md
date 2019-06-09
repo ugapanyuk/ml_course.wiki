@@ -3,7 +3,7 @@
 ## Материалы к экзамену
 
 1. [Требования для допуска к экзамену](https://github.com/ugapanyuk/ml_course/wiki/TMO_DELIVERY)
-1. Вопросы и задачи к экзамену (пока в процессе подготовки)
+1. [Вопросы и задачи к экзамену](https://github.com/ugapanyuk/ml_course/wiki/EXAM_TMO)
 
 ## Лекции:
 
